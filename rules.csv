@@ -1,0 +1,18 @@
+tujuan,aktivitas,kondisi,preferensi,rekomendasi
+menurunkan berat badan,ringan,,,"menu rendah kalori, tinggi serat, rendah lemak"
+menurunkan berat badan,berat,,,"menu tinggi protein, sedang karbohidrat, rendah gula"
+menambah berat badan,ringan,,,"menu tinggi kalori dan protein, dengan karbohidrat kompleks"
+menambah berat badan,berat,,,"menu tinggi kalori, protein, dan lemak sehat"
+menjaga berat badan,,,,"menu seimbang: protein, karbohidrat, dan lemak dalam proporsi seimbang"
+,,diabetes,,"hindari makanan tinggi gula, konsumsi karbohidrat kompleks dan sayuran hijau"
+,,kolesterol tinggi,,"hindari gorengan, perbanyak buah dan lemak sehat seperti alpukat dan ikan"
+,,anemia,,"menu tinggi zat besi dan vitamin C seperti bayam, hati ayam, jeruk"
+,,hipertensi,,"kurangi garam, hindari makanan olahan, konsumsi sayur dan buah segar"
+,ringan,,,menu rendah kalori tapi tetap bergizi seimbang
+,sedang,,,"menu dengan kalori sedang, karbohidrat kompleks, dan protein cukup"
+,berat,,,"menu tinggi protein, karbohidrat kompleks, dan cukup lemak sehat"
+,,,vegetarian,"menu berbasis tumbuhan seperti tempe, tahu, sayur, buah, dan kacang-kacangan"
+,,,non-vegetarian,"menu dengan sumber protein hewani seperti ayam, ikan, telur, dan daging tanpa lemak"
+menurunkan berat badan,ringan,tidak ada penyakit,,salad sayur + dada ayam rebus + jus buah tanpa gula
+menambah massa otot,berat,,non-vegetarian,nasi merah + dada ayam panggang + telur rebus + susu rendah lemak
+menjaga kesehatan,,kolesterol tinggi,vegetarian,oatmeal + buah berry + salad alpukat + jus wortel

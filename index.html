@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pakar Rekomendasi Menu Makanan Sehat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rekomendasi Menu Makanan Sehat</h1>
+        <form id="preferenceForm">
+            <label for="diet">Pilih Jenis Diet:</label>
+            <select id="diet" name="diet">
+                <option value="normal">Normal</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="diabetes">Diabetes</option>
+                <option value="rendah_garam">Rendah Garam</option>
+            </select>
+            <label for="meal">Waktu Makan:</label>
+            <select id="meal" name="meal">
+                <option value="semua">Semua</option>
+                <option value="sarapan">Sarapan</option>
+                <option value="makan_siang">Makan Siang</option>
+                <option value="makan_malam">Makan Malam</option>
+                <option value="snack">Snack</option>
+            </select>
+            <label for="calorie">Batas Kalori Maksimal (opsional):</label>
+            <input type="number" id="calorie" name="calorie" min="0" placeholder="Contoh: 400">
+            <label for="allergy">Alergi (pisahkan dengan koma, contoh: kacang, susu):</label>
+            <input type="text" id="allergy" name="allergy" placeholder="Contoh: kacang, susu">
+            <button type="submit">Dapatkan Rekomendasi</button>
+        </form>
+        <div id="recommendation"></div>
+        <div id="favorites">
+            <h2>Favorit Saya <span id="favCount" class="fav-badge">0</span></h2>
+            <ul id="favList"></ul>
+        </div>
+    </div>
+    <button id="infoBtn" class="info-btn" title="Info Pembuat"><img src="vegetable.jpg" alt="Info" style="width:28px;height:28px;border-radius:50%;vertical-align:middle;"></button>
+    <div id="infoModal" class="info-modal">
+        <div class="info-modal-content">
+            <span id="closeInfo" class="close-info">&times;</span>
+            <div class="team-avatar">
+                <img src="vegetable.jpg" alt="Team" style="width:60px;height:60px;border-radius:50%;box-shadow:0 2px 12px #43cea288;display:block;margin:0 auto 10px auto;background:#fff;">
+            </div>
+            <h2>SUPERTEAM</h2>
+            <p>Novi Eliza Sigalingging</p>
+            <p>202243502582</p>
+            <p>UI/UX Design</p>
+            <hr style="border:0;border-top:1.5px solid #bbb;margin:18px 0;">
+            <p>Muhammad Tegar Aryoseno</p>
+            <p>202243502464</p>
+            <p>Programmer</p>
+            <hr style="border:0;border-top:1.5px solid #bbb;margin:18px 0;">
+            <p>Adelian Fertilian Pesiwarissa</p>
+            <p>202243502513</p>
+            <p>Database Engineer</p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
